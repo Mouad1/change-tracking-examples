@@ -1,0 +1,32 @@
+{
+  "name": "change-tracking-examples",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "start": "tsx example1.ts",
+    "dev": "tsx example1.ts",
+    "build": "tsc",
+    "example1": "tsx example1.ts",
+    "example2": "tsx example2-fluent-api.ts",
+    "example3": "tsx example3-nested-properties.ts",
+    "example4": "tsx example4-array-operations.ts",
+    "example5": "tsx example5-diff-detection.ts",
+    "example6": "tsx example6-object-manipulator.ts",
+    "usecase1": "tsx usecase1-user-profile.ts",
+    "usecase2": "tsx usecase2-form-manager.ts",
+    "usecase3": "tsx usecase3-data-sync.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@mbmj/change-tracking": "^1.0.0"
+  },
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
